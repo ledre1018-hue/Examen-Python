@@ -1,0 +1,188 @@
+{
+  "productos": [
+    {
+      "codigo": "1",
+      "nombre": "TNT",
+      "proveedor": "ACME",
+      "stock_total": 70,
+      "stock_por_bodega": {
+        "Norte": 0,
+        "Centro": 0,
+        "Oriente": 70
+      },
+      "total_entradas": 100,
+      "total_salidas": 30,
+      "rotacion_aproximada": 30.0
+    },
+    {
+      "codigo": "2",
+      "nombre": "TNT",
+      "proveedor": "ACMR",
+      "stock_total": 0,
+      "stock_por_bodega": {
+        "Norte": 0,
+        "Centro": 0,
+        "Oriente": 0
+      },
+      "total_entradas": 0,
+      "total_salidas": 0,
+      "rotacion_aproximada": 0
+    },
+    {
+      "codigo": "3",
+      "nombre": "TNT",
+      "proveedor": "ACME",
+      "stock_total": 0,
+      "stock_por_bodega": {
+        "Norte": 0,
+        "Centro": 0,
+        "Oriente": 0
+      },
+      "total_entradas": 0,
+      "total_salidas": 0,
+      "rotacion_aproximada": 0
+    },
+    {
+      "codigo": "4",
+      "nombre": "TNT",
+      "proveedor": "ACME",
+      "stock_total": 0,
+      "stock_por_bodega": {
+        "Norte": 0,
+        "Centro": 0,
+        "Oriente": 0
+      },
+      "total_entradas": 0,
+      "total_salidas": 0,
+      "rotacion_aproximada": 0
+    },
+    {
+      "codigo": "5",
+      "nombre": "ballesta",
+      "proveedor": "ACME",
+      "stock_total": 50,
+      "stock_por_bodega": {
+        "Norte": 0,
+        "Centro": 50,
+        "Oriente": 0
+      },
+      "total_entradas": 100,
+      "total_salidas": 50,
+      "rotacion_aproximada": 50.0
+    },
+    {
+      "codigo": "6",
+      "nombre": "Grandas",
+      "proveedor": "ACME",
+      "stock_total": 75,
+      "stock_por_bodega": {
+        "Norte": 75,
+        "Centro": 0,
+        "Oriente": 0
+      },
+      "total_entradas": 100,
+      "total_salidas": 25,
+      "rotacion_aproximada": 25.0
+    },
+    {
+      "codigo": "7",
+      "nombre": "puñal",
+      "proveedor": "Zetas",
+      "stock_total": 85,
+      "stock_por_bodega": {
+        "Norte": 0,
+        "Centro": 85,
+        "Oriente": 0
+      },
+      "total_entradas": 100,
+      "total_salidas": 15,
+      "rotacion_aproximada": 15.0
+    },
+    {
+      "codigo": "8",
+      "nombre": "mira laser",
+      "proveedor": "ACME",
+      "stock_total": 95,
+      "stock_por_bodega": {
+        "Norte": 0,
+        "Centro": 0,
+        "Oriente": 95
+      },
+      "total_entradas": 100,
+      "total_salidas": 5,
+      "rotacion_aproximada": 5.0
+    },
+    {
+      "codigo": "9",
+      "nombre": "Pasticho",
+      "proveedor": "M",
+      "stock_total": 77,
+      "stock_por_bodega": {
+        "Norte": 77,
+        "Centro": 0,
+        "Oriente": 0
+      },
+      "total_entradas": 100,
+      "total_salidas": 23,
+      "rotacion_aproximada": 23.0
+    }
+  ],
+  "resumen_general": {
+    "total_productos": 9,
+    "total_stock_sistema": 452,
+    "top_5_mayor_rotacion": [
+      {
+        "codigo": "5",
+        "nombre": "ballesta",
+        "rotacion": 50.0
+      },
+      {
+        "codigo": "1",
+        "nombre": "TNT",
+        "rotacion": 30.0
+      },
+      {
+        "codigo": "6",
+        "nombre": "Grandas",
+        "rotacion": 25.0
+      },
+      {
+        "codigo": "9",
+        "nombre": "Pasticho",
+        "rotacion": 23.0
+      },
+      {
+        "codigo": "7",
+        "nombre": "puñal",
+        "rotacion": 15.0
+      }
+    ],
+    "top_5_menor_rotacion": [
+      {
+        "codigo": "8",
+        "nombre": "mira laser",
+        "rotacion": 5.0
+      },
+      {
+        "codigo": "7",
+        "nombre": "puñal",
+        "rotacion": 15.0
+      },
+      {
+        "codigo": "9",
+        "nombre": "Pasticho",
+        "rotacion": 23.0
+      },
+      {
+        "codigo": "6",
+        "nombre": "Grandas",
+        "rotacion": 25.0
+      },
+      {
+        "codigo": "1",
+        "nombre": "TNT",
+        "rotacion": 30.0
+      }
+    ]
+  }
+}

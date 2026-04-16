@@ -1,0 +1,173 @@
+{
+    "productos": {
+        "1": {
+            "nombre": "TNT",
+            "proveedor": "ACME"
+        },
+        "2": {
+            "nombre": "TNT",
+            "proveedor": "ACMR"
+        },
+        "3": {
+            "nombre": "TNT",
+            "proveedor": "ACME"
+        },
+        "4": {
+            "nombre": "TNT",
+            "proveedor": "ACME"
+        },
+        "5": {
+            "nombre": "ballesta",
+            "proveedor": "ACME"
+        },
+        "6": {
+            "nombre": "Grandas",
+            "proveedor": "ACME"
+        },
+        "7": {
+            "nombre": "pu\u00f1al",
+            "proveedor": "Zetas"
+        },
+        "8": {
+            "nombre": "mira laser",
+            "proveedor": "ACME"
+        },
+        "9": {
+            "nombre": "Pasticho",
+            "proveedor": "M"
+        }
+    },
+    "inventario": {
+        "1": {
+            "norte": 0,
+            "centro": 0,
+            "oriente": 70
+        },
+        "2": {
+            "norte": 0,
+            "centro": 0,
+            "oriente": 0
+        },
+        "3": {
+            "norte": 0,
+            "centro": 0,
+            "oriente": 0
+        },
+        "4": {
+            "norte": 0,
+            "centro": 0,
+            "oriente": 0
+        },
+        "5": {
+            "norte": 0,
+            "centro": 50,
+            "oriente": 0
+        },
+        "6": {
+            "norte": 75,
+            "centro": 0,
+            "oriente": 0
+        },
+        "7": {
+            "norte": 0,
+            "centro": 85,
+            "oriente": 0
+        },
+        "8": {
+            "norte": 0,
+            "centro": 0,
+            "oriente": 95
+        },
+        "9": {
+            "norte": 77,
+            "centro": 0,
+            "oriente": 0
+        }
+    },
+    "historial": [
+        {
+            "cod_producto": "5",
+            "bodega": "centro",
+            "tipo": "Entrada",
+            "cantidad": 100,
+            "descripcion": "arma de lanzar flechas"
+        },
+        {
+            "cod_producto": "5",
+            "bodega": "centro",
+            "tipo": "Salida",
+            "cantidad": 50,
+            "descripcion": "retiro de ballestas"
+        },
+        {
+            "cod_producto": "6",
+            "bodega": "norte",
+            "tipo": "Entrada",
+            "cantidad": 100,
+            "descripcion": "explosivo"
+        },
+        {
+            "cod_producto": "1",
+            "bodega": "oriente",
+            "tipo": "Entrada",
+            "cantidad": 100,
+            "descripcion": "explosivo"
+        },
+        {
+            "cod_producto": "6",
+            "bodega": "norte",
+            "tipo": "Salida",
+            "cantidad": 25,
+            "descripcion": "retiro de explosivos"
+        },
+        {
+            "cod_producto": "1",
+            "bodega": "oriente",
+            "tipo": "Salida",
+            "cantidad": 30,
+            "descripcion": "retiro de explosivos"
+        },
+        {
+            "cod_producto": "7",
+            "bodega": "centro",
+            "tipo": "Entrada",
+            "cantidad": 100,
+            "descripcion": "arma blanca"
+        },
+        {
+            "cod_producto": "8",
+            "bodega": "oriente",
+            "tipo": "Entrada",
+            "cantidad": 100,
+            "descripcion": "ayuda en la punteria"
+        },
+        {
+            "cod_producto": "7",
+            "bodega": "centro",
+            "tipo": "Salida",
+            "cantidad": 15,
+            "descripcion": "extrasion"
+        },
+        {
+            "cod_producto": "8",
+            "bodega": "oriente",
+            "tipo": "Salida",
+            "cantidad": 5,
+            "descripcion": "extraccion"
+        },
+        {
+            "cod_producto": "9",
+            "bodega": "norte",
+            "tipo": "Entrada",
+            "cantidad": 100,
+            "descripcion": "comida"
+        },
+        {
+            "cod_producto": "9",
+            "bodega": "norte",
+            "tipo": "Salida",
+            "cantidad": 23,
+            "descripcion": "retiro de comida"
+        }
+    ]
+}
